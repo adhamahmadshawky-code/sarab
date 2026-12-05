@@ -1,8 +1,1 @@
-{
-  "versionCode": 2,
-  "versionName": "0.2.0",
-  "apkUrl": "https://github.com/adhamahmadshawky-code/sarab/releases/download/v0.2.0/sarab-0.2.0.apk",
-  "notes": "تدرّج أصعب، صبّات متزامنة، تحديث من داخل التطبيق.",
-  "sha256": "8fdaac562b2c329636f11d10cbfc550930805c9de71e582494ec03c964e43ceb",
-  "size": 18198222
-}
+{"versionCode":3,"versionName":"0.2.1","apkUrl":"https://github.com/adhamahmadshawky-code/sarab/releases/download/v0.2.1/sarab-0.2.1.apk","notes":"fix level loading hang; all levels bundled","sha256":"9e912e938936ad312bcd0cfac94bedb6eb481fcfbcd721e1bda0768478c10eb6","size":18201876}
